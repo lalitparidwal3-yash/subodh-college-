@@ -1,2 +1,3 @@
 # subodh-college-
 this is my first Repository......
+Author - lalit paridwal
